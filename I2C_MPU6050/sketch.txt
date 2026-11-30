@@ -1,3 +1,4 @@
+//mpu6050 sensor working for accelerometer
 #include <Wire.h>
 
 void setup() {
